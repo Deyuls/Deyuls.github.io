@@ -11,8 +11,8 @@ svg{width:14px;height:14px;flex:none}
 
 .nav{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
-.logo{font-weight:700;display:flex;align-items:center;gap:10px;white-space:nowrap}
-.logo img{width:28px;height:28px;border-radius:50%;border:1px solid var(--line2)}
+.logo{font-weight:700;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo img{width:20px;height:20px;border-radius:50%;object-fit:cover;display:block}
 .nav nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}.nav nav::-webkit-scrollbar{display:none}
 .nav nav a{color:var(--muted);padding:8px 12px;border-radius:8px;font-weight:500;font-size:14px;white-space:nowrap;transition:color .15s,background .15s}
 .nav nav a:hover{color:var(--text);background:var(--panel)}
